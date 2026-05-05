@@ -1,0 +1,60 @@
+"Table 2.6. Personal Income and Its Disposition, Monthly"
+"Table 2.6. Personal Income and Its Disposition, Monthly"
+"Last Revised on: April 9, 2026 - Next Release Date April 30, 2026"
+Line,,2025,2025,2025,2025,2025,2025,2025,2025,2025,2025,2025,2025,2026,2026
+Line,,JAN,FEB,MAR,APR,MAY,JUN,JUL,AUG,SEP,OCT,NOV,DEC,JAN,FEB
+1,Personal income,25570.5,25705.4,25877.3,26061.1,25925.8,25975.7,26149.6,26278.1,26381.0,26405.7,26494.8,26565.7,26679.1,26661.0
+2,"    Compensation of employees",15431.6,15509.4,15591.7,15599.9,15615.2,15615.8,15758.1,15841.3,15911.2,15967.0,16039.0,16061.4,16143.8,16176.7
+3,"        Wages and salaries",12721.7,12787.0,12857.3,12857.5,12865.3,12857.3,12982.5,13053.4,13112.1,13158.2,13220.0,13236.2,13306.1,13332.0
+4,"            Private industries",10817.5,10877.7,10941.9,10931.6,10937.3,10922.1,11042.0,11111.4,11164.7,11224.7,11282.1,11292.9,11357.8,11377.6
+5,"            Government",1904.2,1909.4,1915.4,1926.0,1928.0,1935.1,1940.5,1942.0,1947.4,1933.5,1937.9,1943.4,1948.3,1954.5
+6,"        Supplements to wages and salaries",2709.9,2722.4,2734.4,2742.4,2749.9,2758.6,2775.6,2787.9,2799.1,2808.7,2819.0,2825.1,2837.7,2844.6
+7,"            Employer contributions for employee pension and insurance funds1",1815.7,1824.1,1831.6,1840.1,1847.3,1856.7,1865.3,1872.8,1880.1,1886.7,1892.7,1898.2,1905.7,1909.8
+8,"            Employer contributions for government social insurance",894.1,898.3,902.8,902.3,902.7,901.9,910.3,915.1,919.0,922.0,926.3,927.0,932.0,934.8
+9,"    Proprietors' income with inventory valuation and capital consumption adjustments",2085.5,2095.5,2128.8,2145.2,2086.5,2083.7,2107.0,2123.4,2122.7,2107.3,2105.6,2121.1,2116.7,2127.5
+10,"        Farm",78.3,74.7,99.6,107.8,62.4,64.3,74.5,88.5,80.6,60.9,58.8,59.1,52.6,62.4
+11,"        Nonfarm",2007.2,2020.8,2029.2,2037.4,2024.1,2019.4,2032.5,2035.0,2042.1,2046.4,2046.9,2062.0,2064.1,2065.1
+12,"    Rental income of persons with capital consumption adjustment",1106.9,1115.8,1124.1,1123.0,1118.8,1115.9,1113.4,1112.5,1110.8,1110.6,1111.2,1111.2,1109.2,1109.5
+13,"    Personal income receipts on assets",4225.3,4177.1,4185.3,4202.2,4208.5,4206.4,4216.1,4210.5,4233.7,4225.5,4249.3,4255.3,4303.7,4269.3
+14,"        Personal interest income",1952.3,1954.5,1956.8,1958.7,1960.6,1962.6,1966.8,1971.1,1975.5,1981.1,1986.9,1992.7,1998.1,2003.4
+15,"        Personal dividend income",2273.0,2222.6,2228.5,2243.5,2247.9,2243.7,2249.3,2239.4,2258.2,2244.4,2262.3,2262.6,2305.6,2265.9
+16,"    Personal current transfer receipts",4708.3,4803.3,4852.4,4995.5,4902.6,4958.7,4976.9,5022.1,5042.8,5041.5,5044.9,5074.2,5093.7,5072.0
+17,"        Government social benefits to persons",4613.2,4685.7,4756.1,4895.8,4802.3,4857.8,4875.4,4907.6,4921.9,4938.0,4940.8,4947.0,4988.4,4966.2
+18,"            Social security2",1504.4,1514.7,1570.5,1678.6,1556.0,1587.9,1574.8,1578.9,1572.6,1580.4,1579.4,1575.3,1624.7,1628.4
+19,"            Medicare3",1161.7,1172.6,1183.6,1194.5,1205.3,1216.2,1226.9,1237.6,1248.3,1258.9,1269.5,1280.1,1290.6,1301.0
+20,"            Medicaid",954.9,953.4,957.3,977.5,992.8,1004.3,1029.4,1047.8,1059.5,1056.2,1050.2,1045.0,1042.7,1039.1
+21,"            Unemployment insurance",37.0,37.1,37.2,37.2,37.9,38.8,38.7,38.6,38.2,38.9,38.6,37.4,36.6,36.7
+22,"            Veterans' benefits",263.7,270.1,275.9,281.3,286.3,290.9,295.2,299.0,302.4,305.3,308.0,310.1,311.9,313.5
+23,"            Other",691.5,737.8,731.7,726.8,723.9,719.7,710.3,705.7,700.9,698.2,695.0,699.1,682.0,647.6
+24,"        Other current transfer receipts, from business (net)",95.1,117.6,96.3,99.7,100.3,100.9,101.6,114.5,120.9,103.5,104.2,127.2,105.2,105.8
+25,"    Less: Contributions for government social insurance, domestic",1987.1,1995.7,2005.0,2004.6,2005.8,2004.8,2021.9,2031.8,2040.1,2046.3,2055.2,2057.6,2087.9,2094.0
+26,Less: Personal current taxes,3135.2,3153.9,3172.9,3188.0,3203.2,3211.5,3246.5,3269.1,3289.5,3309.8,3328.3,3332.7,3231.0,3231.2
+27,Equals: Disposable personal income,22435.3,22551.4,22704.4,22873.1,22722.6,22764.1,22903.1,23009.0,23091.6,23095.8,23166.5,23232.9,23448.1,23429.8
+28,Less: Personal outlays,21286.1,21374.0,21541.1,21604.2,21611.4,21723.3,21873.0,22001.8,22089.5,22170.5,22235.4,22322.5,22391.7,22498.2
+29,"    Personal consumption expenditures",20462.2,20519.8,20683.0,20746.4,20755.0,20868.4,21007.3,21123.8,21202.4,21288.1,21356.0,21445.9,21511.8,21615.1
+30,"    Personal interest payments4",564.6,568.0,571.4,569.4,567.5,565.5,575.7,585.9,596.1,592.8,589.5,586.1,589.0,591.9
+31,"    Personal current transfer payments",259.3,286.2,286.8,288.3,288.9,289.4,290.0,292.1,290.9,289.5,290.0,290.4,290.9,291.3
+32,"        To government",145.0,145.5,146.1,146.6,147.1,147.6,148.1,150.3,149.1,149.5,150.0,150.5,150.9,151.3
+33,"        To the rest of the world (net)",114.3,140.7,140.7,141.7,141.7,141.7,141.8,141.8,141.8,140.0,140.0,140.0,140.0,140.0
+34,Equals: Personal saving,1149.2,1177.4,1163.2,1268.9,1111.2,1040.9,1030.2,1007.1,1002.1,925.4,931.1,910.5,1056.4,931.5
+35,"    Personal saving as a percentage of disposable personal income",5.1,5.2,5.1,5.5,4.9,4.6,4.5,4.4,4.3,4.0,4.0,3.9,4.5,4.0
+,Addenda:,,,,,,,,,,,,,,
+36,"    Personal income excluding current transfer receipts, billions of chained (2017) dollars5",16635.4,16600.6,16695.4,16700.0,16636.1,16583.5,16677.9,16699.7,16720.7,16708.7,16738.9,16716.1,16738.7,16678.7
+,"    Disposable personal income:",,,,,,,,,,,,,,
+37,"        Total, billions of chained (2017) dollars5",17889.8,17910.5,18029.1,18132.9,17980.9,17962.1,18040.9,18076.9,18094.6,18063.1,18078.6,18070.6,18183.1,18100.8
+,"        Per capita:",,,,,,,,,,,,,,
+38,"            Current dollars",65741,66060,66485,66952,66482,66573,66953,67243,67464,67459,67651,67834,68454,68392
+39,"            Chained (2017) dollars",52422,52465,52794,53077,52609,52529,52740,52829,52865,52760,52793,52762,53083,52837
+40,"    Population (midperiod, thousands)6",341268,341378,341496,341632,341784,341945,342076,342178,342277,342366,342439,342495,342540,342581
+,"    Percent change from preceding period:",,,,,,,,,,,,,,
+41,"        Disposable personal income, current dollars",0.5,0.5,0.7,0.7,-0.7,0.2,0.6,0.5,0.4,0.0,0.3,0.3,0.9,-0.1
+42,"        Personal outlays, current dollars",-0.3,0.4,0.8,0.3,0.0,0.5,0.7,0.6,0.4,0.4,0.3,0.4,0.3,0.5
+43,"        Disposable personal income, chained (2017) dollars",0.1,0.1,0.7,0.6,-0.8,-0.1,0.4,0.2,0.1,-0.2,0.1,0.0,0.6,-0.5
+
+Legend/Footnotes
+1. Includes actual employer contributions and actuarially imputed employer contributions to reflect benefits accrued by defined benefit pension plan participants through service to employers in the current period.
+"2. Social security benefits include old-age, survivors, and disability insurance benefits that are distributed from the federal old-age and survivors insurance trust fund and the disability insurance trust fund."
+3. Medicare benefits include hospital and supplementary medical insurance benefits that are distributed from the federal hospital insurance trust fund and the supplementary medical insurance trust fund.
+4. Consists of nonmortgage interest paid by households.  Note that mortgage interest paid by households is an expense item in the calculation of rental income of persons.
+5. The current-dollar measure is deflated by the implicit price deflator for personal consumption expenditures.
+"6. Population is the total population of the United States, including the Armed Forces overseas and the institutionalized population. The monthly estimate is the average of estimates for the first of the month and the first of the following month; the annual and quarterly estimates are averages of the monthly estimates."

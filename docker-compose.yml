@@ -1,0 +1,27 @@
+version: "3.9"
+
+services:
+  forecasting-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: demand-forecasting:latest
+    container_name: demand-forecasting
+    ports:
+      - "8501:8501"
+    # Mount the data directory so the container reads raw + processed files
+    # from the host without baking them into the image.
+    volumes:
+      - ./data:/app/data:ro
+    environment:
+      # Streamlit config can also be set here
+      - STREAMLIT_SERVER_PORT=8501
+      - STREAMLIT_SERVER_ADDRESS=0.0.0.0
+      - STREAMLIT_SERVER_HEADLESS=true
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8501/_stcore/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
