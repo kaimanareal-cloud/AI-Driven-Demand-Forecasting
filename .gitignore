@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Large M5 raw data files (too large for GitHub)
+data/processed/sales_train_validation.csv
+data/processed/calendar.csv
+data/processed/sell_prices.csv
+data/processed/m5_subset.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

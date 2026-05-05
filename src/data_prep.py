@@ -72,7 +72,6 @@ def load_census_retail_data(path=RAW_DIR / "mrtssales92-present.xlsx"):
         months = pd.date_range(f"{sheet}-01-01", periods=len(values), freq="MS")
         for month, value in zip(months, values):
             rows.append({"month": month.to_period("M"), "retail_sales_total": pd.to_numeric(value, errors="coerce")})
-
     return pd.DataFrame(rows).dropna().sort_values("month").drop_duplicates("month")
 
 
@@ -90,7 +89,6 @@ def load_income_data(path=RAW_DIR / "Table.csv"):
     ]
     if income_row.empty:
         return pd.DataFrame(columns=["month", "disposable_income"])
-
     records = []
     for col, year, month_name in zip(raw.columns[2:], years, months):
         year = pd.to_numeric(year, errors="coerce")
@@ -98,12 +96,10 @@ def load_income_data(path=RAW_DIR / "Table.csv"):
             continue
         date = pd.to_datetime(f"{month_name} {int(year)}", format="%b %Y", errors="coerce")
         if pd.notna(date):
-            records.append(
-                {
-                    "month": date.to_period("M"),
-                    "disposable_income": pd.to_numeric(income_row.iloc[0][col], errors="coerce"),
-                }
-            )
+            records.append({
+                "month": date.to_period("M"),
+                "disposable_income": pd.to_numeric(income_row.iloc[0][col], errors="coerce"),
+            })
     return pd.DataFrame(records).dropna().sort_values("month").drop_duplicates("month")
 
 
@@ -111,9 +107,8 @@ def load_cpi_data(path=RAW_DIR / "historical-cpi-u-202603.xlsx"):
     """Load monthly CPI-U values from the BLS historical workbook."""
     raw = pd.read_excel(path, sheet_name="Index values", header=None)
     header_idx = raw.index[raw.iloc[:, 1].astype(str).str.strip().eq("Year")][0]
-    values = raw.iloc[header_idx + 2 :, 1:14].copy()
+    values = raw.iloc[header_idx + 2:, 1:14].copy()
     values.columns = ["year", "jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
-
     records = []
     for _, row in values.iterrows():
         year = pd.to_numeric(row["year"], errors="coerce")
@@ -141,7 +136,39 @@ def merge_sales_macro(sales_df, macro_df):
     return df.merge(macro_df, on="month", how="left").sort_values(["item_id", "date"]).reset_index(drop=True)
 
 
+def load_sample_data(sample_path=PROCESSED_DIR / "m5_sample.csv", max_items=None):
+    """Load the pre-processed sample CSV (Streamlit Cloud fallback)."""
+    df = pd.read_csv(sample_path, low_memory=False)
+    df["date"] = pd.to_datetime(df["date"])
+    df["month"] = pd.PeriodIndex(df["month"], freq="M")
+    if max_items:
+        top_items = df["item_id"].drop_duplicates().head(max_items)
+        df = df[df["item_id"].isin(top_items)]
+    return df.sort_values(["item_id", "date"]).reset_index(drop=True)
+
+
 def build_dataset(save_path=None, **sales_kwargs):
+    """Build merged sales + macro dataset; falls back to sample CSV on Streamlit Cloud."""
+    sales_path = PROCESSED_DIR / "sales_train_validation.csv"
+    sample_path = PROCESSED_DIR / "m5_sample.csv"
+
+    if not sales_path.exists() and sample_path.exists():
+        max_items = sales_kwargs.get("max_items", None)
+        df = load_sample_data(sample_path=sample_path, max_items=max_items)
+        try:
+            macro = load_macro_data()
+            for col in ["retail_sales_total", "disposable_income", "cpi"]:
+                if col in df.columns:
+                    df = df.drop(columns=[col])
+            df = merge_sales_macro(df, macro)
+        except Exception:
+            pass
+        numeric_macro = ["retail_sales_total", "disposable_income", "cpi"]
+        existing = [c for c in numeric_macro if c in df.columns]
+        if existing:
+            df[existing] = df[existing].ffill().bfill()
+        return df
+
     sales = load_sales_data(**sales_kwargs)
     macro = load_macro_data()
     df = merge_sales_macro(sales, macro)
