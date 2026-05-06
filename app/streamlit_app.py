@@ -303,6 +303,7 @@ inventory = optimize_inventory(
     xgb_result.predictions,
     lead_time=lead_time,
     service_level=service_level,
+    rmse_forecast=xgb_result.rmse,
 )
 simulation = simulate_inventory(
     xgb_result.actual,
@@ -423,7 +424,7 @@ with tab3:
 
     st.markdown(
         f"**Service Level Target:** {service_level_pct}% &nbsp;|&nbsp; "
-        f"**Demand Std Dev:** {inventory['demand_std']:.4f}"
+        f"**Forecast RMSE (used for safety stock):** {inventory['forecast_rmse']:.4f}"
     )
     st.markdown("---")
     st.subheader("How Inventory Moves Over Time")

@@ -152,7 +152,8 @@ def build_dataset(save_path=None, **sales_kwargs):
     sales_path = PROCESSED_DIR / "sales_train_validation.csv"
     sample_path = PROCESSED_DIR / "m5_sample.csv"
 
-    if not sales_path.exists() and sample_path.exists():
+    calendar_path = PROCESSED_DIR / "calendar.csv"
+    if not (sales_path.exists() and calendar_path.exists()) and sample_path.exists():
         max_items = sales_kwargs.get("max_items", None)
         df = load_sample_data(sample_path=sample_path, max_items=max_items)
         try:

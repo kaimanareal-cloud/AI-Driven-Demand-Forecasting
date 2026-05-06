@@ -9,10 +9,9 @@ services:
     container_name: demand-forecasting
     ports:
       - "8501:8501"
-    # Mount the data directory so the container reads raw + processed files
-    # from the host without baking them into the image.
-    volumes:
-      - ./data:/app/data:ro
+    # Data is baked into the image via COPY . . in the Dockerfile.
+    # The m5_sample.csv fallback is used automatically when the full M5 files
+    # are not present (they're too large to include).
     environment:
       # Streamlit config can also be set here
       - STREAMLIT_SERVER_PORT=8501
